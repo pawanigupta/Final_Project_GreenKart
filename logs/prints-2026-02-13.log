@@ -1,0 +1,5 @@
+17:07:14.135 [main] TRACE org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle stcellrefe4e0type
+17:07:14.170 [main] TRACE org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle stxstringf179type
+17:07:14.184 [main] TRACE org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle stcelltypebf95type
+17:07:16.667 [main] DEBUG stepDefinitions.ValidatingCartStep - Item is searched
+17:07:18.846 [main] DEBUG stepDefinitions.ValidatingCartStep - Item added to cart

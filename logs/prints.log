@@ -1,0 +1,4 @@
+10:22:31.334 [main] TRACE org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle stcelltypebf95type
+10:22:33.650 [main] DEBUG stepDefinitions.ValidatingCartStep - Item is searched
+10:22:35.811 [main] DEBUG stepDefinitions.ValidatingCartStep - Item added to cart
+10:22:40.079 [main] DEBUG stepDefinitions.ValidatingCartStep - Checkout price is shown
